@@ -46,22 +46,6 @@ while True:
     print("3.Withdraw Money")
     print("4.Transaction History")
     print("5.Exit")
-    
-    choice = input("Enter a choice:")
-    if choice == "1":
-        name = input("Enter a name :")
-        add_account(name)
-    elif choice == "2":
-        deposit_money()
-    elif choice == "3":
-        withdraw_money()
-    elif choice == "4":
-        history()
-    elif choice == "5":
-        print("GOOD BYEEE....")
-        break
-    else:
-        print("Invaild choice ")
-        
+    break
 
     
