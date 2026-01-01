@@ -9,6 +9,16 @@ def add_account(name):
             "balance": 0,
             "history" : "Account created"
         }
+#deposit money
+def deposit_money():
+    account_number = int(input("Enter your account number:"))
+    if account_number in accounts:
+        money = int(input("Enter amount:"))
+        accounts[account_number]["balance"] += money
+    else:
+        print("Account not found!!")
+
+
     
 #menu Setup 
 while True:
@@ -18,7 +28,5 @@ while True:
     print("4.Transaction History")
     print("5.Exit")
     break
-name = "vikas"
-add_account(name)
-print(accounts)
+
     
