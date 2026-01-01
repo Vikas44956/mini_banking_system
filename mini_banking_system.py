@@ -16,6 +16,7 @@ def deposit_money():
         money = int(input("Enter amount:"))
         accounts[account_number]["balance"] += money
         print("Money Deposited succesfully")
+        accounts[account_number["hisory"] ] += money,"Deposit"
     else:
         print("Account not found!!")
 
@@ -26,10 +27,17 @@ def deposit_money():
         money = int(input("Enter amount:"))
         accounts[account_number]["balance"] -= money
         print("Money withdrawed succesfully")
+        accounts[account_number]["history"] += (money, "withdrawed")
     else:
         print("Account not found!!")
 
-
+#History
+def history():
+    account_number = int(input("Enter your account number:"))
+    if account_number in accounts:
+        print(accounts[account_number["hisory"]])
+    else:
+        print("NO account found")
     
 #menu Setup 
 while True:
