@@ -15,6 +15,17 @@ def deposit_money():
     if account_number in accounts:
         money = int(input("Enter amount:"))
         accounts[account_number]["balance"] += money
+        print("Money Deposited succesfully")
+    else:
+        print("Account not found!!")
+
+#withdraw money
+def deposit_money():
+    account_number = int(input("Enter your account number:"))
+    if account_number in accounts:
+        money = int(input("Enter amount:"))
+        accounts[account_number]["balance"] -= money
+        print("Money withdrawed succesfully")
     else:
         print("Account not found!!")
 
