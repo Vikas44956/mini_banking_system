@@ -21,7 +21,7 @@ def deposit_money():
         print("Account not found!!")
 
 #withdraw money
-def deposit_money():
+def withdraw_money():
     account_number = int(input("Enter your account number:"))
     if account_number in accounts:
         money = int(input("Enter amount:"))
@@ -46,6 +46,22 @@ while True:
     print("3.Withdraw Money")
     print("4.Transaction History")
     print("5.Exit")
-    break
+    
+    choice = input("Enter a choice:")
+    if choice == "1":
+        name = input("Enter a name :")
+        add_account(name)
+    elif choice == "2":
+        deposit_money()
+    elif choice == "3":
+        withdraw_money()
+    elif choice == "4":
+        history()
+    elif choice == "5":
+        print("GOOD BYEEE....")
+        break
+    else:
+        print("Invaild choice ")
+        
 
     
